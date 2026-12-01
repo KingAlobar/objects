@@ -61982,6 +61982,28 @@
     "imageUrl": "https://samsobjectfinder.com/images/characters/vests/platecarrierholster_camo/platecarrierholster_camo.jpg"
   },
   {
+    "objectName": "PlateCarrierHolster_Desert",
+    "inGameName": "Holster",
+    "category": "characters",
+    "modelType": "Config",
+    "path": "dz/characters/vests",
+    "usableOnConsole": true,
+    "searchTags": "vests, military, combat, protection, gun, loot",
+    "linked-variant": [
+      "dzobj_dpf99g55ct",
+      "dzobj_f5royqvo5s",
+      "dzobj_qlsfqgc1sq",
+      "dzobj_z4b9xepe4v"
+    ],
+    "linked-p3d": "",
+    "dimensionsVisual": [
+      0.24039782583713531,
+      0.231751702260226,
+      0.4178815111517906
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/8718fd18b7cb65d8ef01c828b16c453d976ebb18/PlateCarrierHolster_Desert.png"
+  },
+  {
     "objectName": "PlateCarrierHolster_Green",
     "inGameName": "Holster",
     "category": "characters",
