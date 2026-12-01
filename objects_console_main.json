@@ -57512,7 +57512,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/structures_sakhal/industrial/misc/misc_tirepile_burning_de.jpg"
   },
   {
-    "objectName": "MK4Optic_black",
+    "objectName": "MK4Optic_Black",
     "inGameName": "M4-A1 Carry Handle Sights",
     "category": "weapons",
     "modelType": "Config",
@@ -57534,7 +57534,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/weapons/attachments/optics/mk4optic_black/mk4optic_black.jpg"
   },
   {
-    "objectName": "MK4Optic_green",
+    "objectName": "MK4Optic_Green",
     "inGameName": "M4-A1 Carry Handle Sights",
     "category": "weapons",
     "modelType": "Config",
@@ -57556,7 +57556,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/weapons/attachments/optics/mk4optic_green/mk4optic_green.jpg"
   },
   {
-    "objectName": "MK4Optic_tan",
+    "objectName": "MK4Optic_Tan",
     "inGameName": "M4-A1 Carry Handle Sights",
     "category": "weapons",
     "modelType": "Config",
@@ -57588,9 +57588,9 @@
     "image": "images/weapons/pistols/mkii/mkii/mkii.jpg",
     "id": "dzobj_h6qp25q5yc",
     "dimensionsVisual": [
-      0.5,
-      0.5,
-      0.5
+      2,
+      0.875,
+      1.473
     ],
     "imageUrl": "https://samsobjectfinder.com/images/weapons/pistols/mkii/mkii/mkii.jpg"
   },
