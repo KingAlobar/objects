@@ -1136,7 +1136,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_380/ammo_380.jpg"
   },
   {
-    "objectName": "Ammo_40mm_Chemgas",
+    "objectName": "Ammo_40mm_ChemGas",
     "inGameName": "40mm PO-X Grenade",
     "category": "weapons",
     "modelType": "Config",
@@ -7740,7 +7740,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/characters/headgear/bandana_blue/bandana_blue.jpg"
   },
   {
-    "objectName": "Bandana_camopattern",
+    "objectName": "Bandana_Camopattern",
     "inGameName": "Bandana",
     "category": "characters",
     "modelType": "Config",
@@ -7821,7 +7821,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/characters/headgear/bandana_pink/bandana_pink.jpg"
   },
   {
-    "objectName": "Bandana_PolkaPattern",
+    "objectName": "Bandana_Polkapattern",
     "inGameName": "Bandana",
     "category": "characters",
     "modelType": "Config",
@@ -7848,7 +7848,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/characters/headgear/bandana_polkapattern/bandana_polkapattern.jpg"
   },
   {
-    "objectName": "Bandana_RedPattern",
+    "objectName": "Bandana_Redpattern",
     "inGameName": "Bandana",
     "category": "characters",
     "modelType": "Config",
@@ -14118,7 +14118,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/characters/pants/chainmail_leggings/chainmail_leggings.jpg"
   },
   {
-    "objectName": "Chainsaw",
+    "objectName": "ChainSaw",
     "inGameName": "Chainsaw",
     "category": "weapons",
     "modelType": "Config",
@@ -16709,7 +16709,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/weapons/firearms/cz527/cz527/cz527.jpg"
   },
   {
-    "objectName": "CZ527_desert",
+    "objectName": "CZ527_Desert",
     "inGameName": "CR-527",
     "category": "weapons",
     "modelType": "Config",
@@ -16726,7 +16726,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/weapons/firearms/cz527/cz527_desert/cz527_desert.jpg"
   },
   {
-    "objectName": "CZ527_winter",
+    "objectName": "CZ527_Winter",
     "inGameName": "CR-527",
     "category": "weapons",
     "modelType": "Config",
@@ -22523,7 +22523,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/weapons/pistols/fnx45/fnx45_arrow/fnx45_arrow.jpg"
   },
   {
-    "objectName": "Foxpelt",
+    "objectName": "FoxPelt",
     "inGameName": "Fox Pelt",
     "category": "gear",
     "modelType": "Config",
@@ -50679,7 +50679,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/structures_takistan/wrecks/wheeled/land_wreck_pickup01_aban_yellow/land_wreck_pickup01_aban_yellow.jpg"
   },
   {
-    "objectName": "Land_wreck_pickup01_aban_yellow_DE",
+    "objectName": "Land_Wreck_pickup01_aban_yellow_DE",
     "inGameName": "Land_wreck_pickup01_aban_yellow_DE",
     "category": "structures_takistan",
     "modelType": "Config",
@@ -51192,7 +51192,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/structures_sakhal/wrecks/land_wreck_sed02_aban1_police.jpg"
   },
   {
-    "objectName": "Land_wreck_sed02_aban1_police_DE",
+    "objectName": "Land_Wreck_sed02_aban1_Police_DE",
     "inGameName": "Land_wreck_sed02_aban1_police_DE",
     "category": "structures_sakhal",
     "modelType": "Config",
@@ -51211,27 +51211,6 @@
       4.36911153793335
     ],
     "imageUrl": "https://samsobjectfinder.com/images/structures_sakhal/wrecks/land_wreck_sed02_aban1_police_de.jpg"
-  },
-  {
-    "objectName": "Land_Wreck_sed02_aban1_Police_DE",
-    "inGameName": "Land_Wreck_sed02_aban1_Police_DE",
-    "category": "structures",
-    "modelType": "Config",
-    "path": "dz/structures/wrecks/vehicles",
-    "usableOnConsole": true,
-    "searchTags": "vehicles, wrecks, sedan_02, sarka",
-    "image": "images/structures/wrecks/vehicles/land_wreck_sed02_aban1_yellow/land_wreck_sed02_aban1_yellow.jpg",
-    "id": "dzobj_r59gs8nhdp",
-    "linked-variant": [
-      "dzobj_i8nkzk84zc",
-      "dzobj_p5yx1ummax"
-    ],
-    "dimensionsVisual": [
-      1.7970203757286072,
-      1.5467336773872375,
-      4.36911153793335
-    ],
-    "imageUrl": "https://samsobjectfinder.com/images/structures/wrecks/vehicles/land_wreck_sed02_aban1_yellow/land_wreck_sed02_aban1_yellow.jpg"
   },
   {
     "objectName": "Land_Wreck_sed02_aban1_red",
@@ -51360,7 +51339,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/structures_sakhal/wrecks/land_wreck_sed02_aban2_police.jpg"
   },
   {
-    "objectName": "Land_wreck_sed02_aban2_police_DE",
+    "objectName": "Land_Wreck_sed02_aban2_Police_DE",
     "inGameName": "Land_wreck_sed02_aban2_police_DE",
     "category": "structures_sakhal",
     "modelType": "Config",
@@ -51379,27 +51358,6 @@
       4.371562957763672
     ],
     "imageUrl": "https://samsobjectfinder.com/images/structures_sakhal/wrecks/land_wreck_sed02_aban2_police_de.jpg"
-  },
-  {
-    "objectName": "Land_Wreck_sed02_aban2_Police_DE",
-    "inGameName": "Land_Wreck_sed02_aban2_Police_DE",
-    "category": "structures",
-    "modelType": "Config",
-    "path": "dz/structures/wrecks/vehicles",
-    "usableOnConsole": true,
-    "searchTags": "vehicles, wrecks, sedan_02, sarka",
-    "image": "images/structures/wrecks/vehicles/land_wreck_sed02_aban2_yellow/land_wreck_sed02_aban2_yellow.jpg",
-    "id": "dzobj_3385htdwgm",
-    "linked-variant": [
-      "dzobj_8odxx21ikf",
-      "dzobj_xx33nkttnx"
-    ],
-    "dimensionsVisual": [
-      1.7107670307159424,
-      1.5279282927513123,
-      4.371562957763672
-    ],
-    "imageUrl": "https://samsobjectfinder.com/images/structures/wrecks/vehicles/land_wreck_sed02_aban2_yellow/land_wreck_sed02_aban2_yellow.jpg"
   },
   {
     "objectName": "Land_Wreck_sed02_aban2_red",
@@ -53794,7 +53752,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/gear/tools/lockpick/lockpick.jpg"
   },
   {
-    "objectName": "Longhorn",
+    "objectName": "LongHorn",
     "inGameName": "Longhorn",
     "category": "weapons",
     "modelType": "Config",
@@ -54860,7 +54818,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/weapons/attachments/magazine/mag_cz527_5rnd/mag_cz527_5rnd.jpg"
   },
   {
-    "objectName": "Mag_CZ550_10rnd",
+    "objectName": "Mag_CZ550_10Rnd",
     "inGameName": "10rd CR-550 Mag",
     "category": "weapons",
     "modelType": "Config",
@@ -57673,7 +57631,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/gear/medical/morphine/morphine.jpg"
   },
   {
-    "objectName": "MorsecodeLeaflet_blood",
+    "objectName": "MorseCodeLeaflet_Blood",
     "inGameName": "Morse Code Leaflet",
     "category": "gear",
     "modelType": "Config",
@@ -57690,7 +57648,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/gear/consumables/morsecodeleaflet_blood/morsecodeleaflet_blood.jpg"
   },
   {
-    "objectName": "MorsecodeLeaflet_coffee",
+    "objectName": "MorseCodeLeaflet_Coffee",
     "inGameName": "Morse Code Leaflet",
     "category": "gear",
     "modelType": "Config",
@@ -57707,7 +57665,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/gear/consumables/morsecodeleaflet_coffee/morsecodeleaflet_coffee.jpg"
   },
   {
-    "objectName": "MorsecodeLeaflet_fire",
+    "objectName": "MorseCodeLeaflet_Fire",
     "inGameName": "Morse Code Leaflet",
     "category": "gear",
     "modelType": "Config",
@@ -61461,7 +61419,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/gear/cooking/petrollighter/petrollighter.jpg"
   },
   {
-    "objectName": "Petushokhat_Black",
+    "objectName": "PetushokHat_Black",
     "inGameName": "Petushok",
     "category": "characters",
     "modelType": "Config",
@@ -61483,7 +61441,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/characters/headgear/petushokhat_black/petushokhat_black.jpg"
   },
   {
-    "objectName": "Petushokhat_Green",
+    "objectName": "PetushokHat_Green",
     "inGameName": "Petushok",
     "category": "characters",
     "modelType": "Config",
@@ -61505,7 +61463,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/characters/headgear/petushokhat_green/petushokhat_green.jpg"
   },
   {
-    "objectName": "Petushokhat_Yellow",
+    "objectName": "PetushokHat_Yellow",
     "inGameName": "Petushok",
     "category": "characters",
     "modelType": "Config",
@@ -68579,7 +68537,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/characters/backpacks/sling_bag_black.jpg"
   },
   {
-    "objectName": "SlingBag_Brown",
+    "objectName": "Slingbag_Brown",
     "inGameName": "Sling Bag",
     "category": "characters",
     "modelType": "Config",
@@ -75641,7 +75599,7 @@
     "imageUrl": ""
   },
   {
-    "objectName": "StaticObj_Decal_bulletholes_big_01_DE",
+    "objectName": "StaticObj_decal_bulletholes_big_01_DE",
     "inGameName": "StaticObj_Decal_bulletholes_big_01_DE",
     "category": "structures_takistan",
     "modelType": "Config",
@@ -75675,7 +75633,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/structures_takistan/roads/decals/staticobj_decal_bulletholes_big_01_nolc/staticobj_decal_bulletholes_big_01_nolc.jpg"
   },
   {
-    "objectName": "StaticObj_Decal_BulletHoles_Big_01_nolc_DE",
+    "objectName": "StaticObj_decal_bulletholes_big_01_nolc_DE",
     "inGameName": "StaticObj_Decal_BulletHoles_Big_01_nolc_DE",
     "category": "structures_takistan",
     "modelType": "Config",
@@ -75709,7 +75667,7 @@
     "imageUrl": ""
   },
   {
-    "objectName": "StaticObj_Decal_BulletHoles_Big_02_DE",
+    "objectName": "StaticObj_decal_bulletholes_big_02_DE",
     "inGameName": "StaticObj_Decal_BulletHoles_Big_02_DE",
     "category": "structures_takistan",
     "modelType": "Config",
@@ -75743,7 +75701,7 @@
     "imageUrl": ""
   },
   {
-    "objectName": "StaticObj_Decal_BulletHoles_Small_01_DE",
+    "objectName": "StaticObj_decal_bulletholes_small_01_DE",
     "inGameName": "StaticObj_Decal_BulletHoles_Small_01_DE",
     "category": "structures_takistan",
     "modelType": "Config",
@@ -75777,7 +75735,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/structures_takistan/roads/decals/staticobj_decal_bulletholes_small_01_nolc/staticobj_decal_bulletholes_small_01_nolc.jpg"
   },
   {
-    "objectName": "StaticObj_Decal_BulletHoles_Small_01_nolc_DE",
+    "objectName": "StaticObj_decal_bulletholes_small_01_nolc_DE",
     "inGameName": "StaticObj_Decal_BulletHoles_Small_01_nolc_DE",
     "category": "structures_takistan",
     "modelType": "Config",
@@ -75811,7 +75769,7 @@
     "imageUrl": ""
   },
   {
-    "objectName": "StaticObj_Decal_BulletHoles_Small_02_DE",
+    "objectName": "StaticObj_decal_bulletholes_small_02_DE",
     "inGameName": "StaticObj_Decal_BulletHoles_Small_02_DE",
     "category": "structures_takistan",
     "modelType": "Config",
@@ -77575,7 +77533,7 @@
     "imageUrl": ""
   },
   {
-    "objectName": "StaticObj_Decal_ScorchMark_01_large_f_DE",
+    "objectName": "StaticObj_decal_scorchmark_01_large_f_DE",
     "inGameName": "StaticObj_Decal_ScorchMark_01_large_f_DE",
     "category": "structures_takistan",
     "modelType": "Config",
@@ -77609,7 +77567,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/structures_takistan/roads/decals/staticobj_decal_scorchmark_01_large_f_nolc/staticobj_decal_scorchmark_01_large_f_nolc.jpg"
   },
   {
-    "objectName": "StaticObj_Decal_ScorchMark_01_large_f_nolc_DE",
+    "objectName": "StaticObj_decal_scorchmark_01_large_f_nolc_DE",
     "inGameName": "StaticObj_Decal_ScorchMark_01_large_f_nolc_DE",
     "category": "structures_takistan",
     "modelType": "Config",
@@ -77643,7 +77601,7 @@
     "imageUrl": ""
   },
   {
-    "objectName": "StaticObj_Decal_ScorchMark_01_small_f_DE",
+    "objectName": "StaticObj_decal_scorchmark_01_small_f_DE",
     "inGameName": "StaticObj_Decal_ScorchMark_01_small_f_DE",
     "category": "structures_takistan",
     "modelType": "Config",
@@ -77677,7 +77635,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/structures_takistan/roads/decals/staticobj_decal_scorchmark_01_small_f_nolc/staticobj_decal_scorchmark_01_small_f_nolc.jpg"
   },
   {
-    "objectName": "StaticObj_Decal_ScorchMark_01_small_f_nolc_DE",
+    "objectName": "StaticObj_decal_scorchmark_01_small_f_nolc_DE",
     "inGameName": "StaticObj_Decal_ScorchMark_01_small_f_nolc_DE",
     "category": "structures_takistan",
     "modelType": "Config",
@@ -87821,7 +87779,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/structures/military/misc/staticobj_misc_barbedwire.jpg"
   },
   {
-    "objectName": "StaticObj_Misc_Barbedwire_DE",
+    "objectName": "StaticObj_Misc_BarbedWire_DE",
     "inGameName": "StaticObj_Misc_Barbedwire_DE",
     "category": "structures",
     "modelType": "Config",
@@ -122087,7 +122045,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/characters_takistan/headgear/turbanhat_red/turbanhat_red.jpg"
   },
   {
-    "objectName": "TurbanHat_SkyBlue",
+    "objectName": "TurbanHat_Skyblue",
     "inGameName": "Turban",
     "category": "characters_takistan",
     "modelType": "Config",
@@ -128895,7 +128853,7 @@
     "imageUrl": "https://samsobjectfinder.com/images/characters/zombies/zmbm_motobikerfat_blue/zmbm_motobikerfat_blue.jpg"
   },
   {
-    "objectName": "ZmbM_Mummy",
+    "objectName": "Zmbm_Mummy",
     "inGameName": "ZmbM_Mummy",
     "category": "characters",
     "modelType": "Config",
