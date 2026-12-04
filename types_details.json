@@ -3954,6 +3954,22 @@
         ]
     },
     {
+        "itemName": "Bark_Palm",
+        "sub_category": "tools_crafted",
+        "slotSize": 2,
+        "attachmentsslots": 0,
+        "cargo_capacity": 0,
+        "rotation_preset": "0.0 90.0 0.0",
+        "rotation_preset2": "0.0 -90.0 0.0",
+        "imageUrl": "https://samsobjectfinder.com/images/gear_takistan/consumables/bark_palm/bark_palm.jpg",
+        "image": "images/gear/consumables/bark_oak/bark_palm.jpg",
+        "dimensionsVisual": [
+            0.4123092144727707,
+            0.04822689201682806,
+            0.16731151938438416
+        ]
+    },
+    {
         "itemName": "Barrel_Blue",
         "sub_category": "containers_barrel",
         "slotSize": 150,
@@ -12727,6 +12743,22 @@
         ]
     },
     {
+        "itemName": "RoundGoby",
+        "sub_category": "food_crafted",
+        "slotSize": 6,
+        "attachmentsslots": 0,
+        "cargo_capacity": 0,
+        "rotation_preset": "0.0 0.0 0.0",
+        "rotation_preset2": "0.0 180.0 0.0",
+        "imageUrl": "https://samsobjectfinder.com/images/gear_takistan/food/roundgoby/roundgoby.jpg",
+        "image": "images/gear_takistan/food/roundgoby/roundgoby.jpg",
+        "dimensionsVisual": [
+            0.17011534422636032,
+            0.47548115998506546,
+            0.18049240857362747
+        ]
+    },
+    {
         "itemName": "GorkaEJacket_Autumn",
         "sub_category": "clothes_top",
         "slotSize": 12,
@@ -13138,6 +13170,22 @@
         "rotation_preset2": "0.0 -90.0 0.0",
         "imageUrl": "https://samsobjectfinder.com/images/gear/crafting/handdrillkit/handdrillkit.jpg",
         "image": "images/gear/crafting/handdrillkit/handdrillkit.jpg",
+        "dimensionsVisual": [
+            0.06399480765685439,
+            0.4601799100637436,
+            0.1673119030892849
+        ]
+    },
+    {
+        "itemName": "HandDrillKitPalm",
+        "sub_category": "tools_crafted",
+        "slotSize": 4,
+        "attachmentsslots": 0,
+        "cargo_capacity": 0,
+        "rotation_preset": "0.0 90.0 0.0",
+        "rotation_preset2": "0.0 -90.0 0.0",
+        "imageUrl": "https://samsobjectfinder.com/images/gear_takistan/consumables/bark_palm/bark_palm.jpg",
+        "image": "images/gear_takistan/consumables/bark_palm/bark_palm.jpg",
         "dimensionsVisual": [
             0.06399480765685439,
             0.4601799100637436,
@@ -14786,6 +14834,22 @@
         "rotation_preset2": "0.0 -90.0 0.0",
         "imageUrl": "https://samsobjectfinder.com/images/weapons/attachments/optics/holooptic/holooptic.jpg",
         "image": "images/weapons/attachments/optics/holooptic/holooptic.jpg",
+        "dimensionsVisual": [
+            0.09009822830557823,
+            0.06844887835904956,
+            0.054552800953388214
+        ]
+    },
+    {
+        "itemName": "HoloOptic_Black",
+        "sub_category": "weaponOptics",
+        "slotSize": 2,
+        "attachmentsslots": 0,
+        "cargo_capacity": 0,
+        "rotation_preset": "0.0 90.0 0.0",
+        "rotation_preset2": "0.0 -90.0 0.0",
+        "imageUrl": "https://samsobjectfinder.com/images/weapons/attachments/optics/holooptic_black/holooptic_black.jpg",
+        "image": "images/weapons/attachments/optics/holooptic/holooptic_black.jpg",
         "dimensionsVisual": [
             0.09009822830557823,
             0.06844887835904956,
@@ -20766,6 +20830,38 @@
             0.3142254650592804
         ]
     },
+	{
+	"itemName": "MouflonPelt",
+	"sub_category": "tools_crafted",
+        "slotSize": 16,
+        "attachmentsslots": 0,
+        "cargo_capacity": 0,
+        "rotation_preset": "0.0 0.0 0.0",
+        "rotation_preset2": "0.0 90.0 0.0",
+	"image": "images/gear/consumables/mouflonpelt/mouflonpelt.jpg",
+	"dimensionsVisual": [
+	  0.5913447886705399,
+	  0.05620548757724464,
+	  0.5811403691768646
+	],
+	"imageUrl": "https://samsobjectfinder.com/images/gear/consumables/mouflonpelt/mouflonpelt.jpg"
+	},
+	{
+	"objectName": "MouflonSteakMeat",
+	"sub_category": "food_crafted",
+        "slotSize": 2,
+        "attachmentsslots": 0,
+        "cargo_capacity": 0,
+        "rotation_preset": "0.0 0.0 0.0",
+        "rotation_preset2": "0.0 90.0 0.0",
+	"image": "images/gear/food/mouflonsteakmeat/mouflonsteakmeat.jpg",
+	"dimensionsVisual": [
+	  0.085,
+	  0.047,
+	  0.289
+	],
+	"imageUrl": "https://samsobjectfinder.com/images/gear/food/mouflonsteakmeat/mouflonsteakmeat.jpg"
+	},
     {
         "itemName": "MountainBag_Blue",
         "sub_category": "containers_bag",
