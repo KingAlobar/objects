@@ -9555,7 +9555,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/CZ527_Black.png"
   },
   {
     "itemName": "CZ527_Camo",
@@ -9564,7 +9565,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/CZ527_Camo.png"
   },
   {
     "itemName": "CZ527_Green",
@@ -9573,7 +9575,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/CZ527_Green.png"
   },
   {
     "itemName": "CZ550",
@@ -12206,7 +12209,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/GardenPlotGreenhouse.png"
   },
   {
     "itemName": "GardenPlotPolytunnel",
@@ -12215,7 +12219,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/GardenPlotPolytunnel.png"
   },
   {
     "itemName": "GasMask",
@@ -13007,7 +13012,8 @@
     "attachmentsslots": 1,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 0.0 0.0",
-    "rotation_preset2": "0.0 90.0 0.0"
+    "rotation_preset2": "0.0 90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/GorkaHelmet_Black.png"
   },
   {
     "itemName": "GorkaHelmet_Green",
@@ -13016,7 +13022,8 @@
     "attachmentsslots": 1,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 0.0 0.0",
-    "rotation_preset2": "0.0 90.0 0.0"
+    "rotation_preset2": "0.0 90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/GorkaHelmet_Green.png"
   },
   {
     "itemName": "GorkaHelmetVisor",
@@ -18177,7 +18184,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/M4_CQBBttstck_Black.png"
   },
   {
     "itemName": "M4_CQBBttstck_Green",
@@ -18186,7 +18194,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/M4_CQBBttstck_Green.png"
   },
   {
     "itemName": "M4_MPBttstck",
@@ -18211,7 +18220,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/M4_MPBttstck_Black.png"
   },
   {
     "itemName": "M4_MPBttstck_Green",
@@ -18220,7 +18230,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/M4_MPBttstck_Green.png"
   },
   {
     "itemName": "M4_MPHndgrd",
@@ -18245,7 +18256,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/M4_MPHndgrd_Black.png"
   },
   {
     "itemName": "M4_MPHndgrd_Green",
@@ -18254,7 +18266,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/M4_MPHndgrd_Green.png"
   },
   {
     "itemName": "M4_OEBttstck",
@@ -18279,7 +18292,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/M4_OEBttstck_Black.png"
   },
   {
     "itemName": "M4_OEBttstck_Green",
@@ -18288,7 +18302,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/M4_OEBttstck_Green.png"
   },
   {
     "itemName": "M4_PlasticHndgrd",
@@ -18313,7 +18328,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/M4_PlasticHndgrd_Black.png"
   },
   {
     "itemName": "M4_PlasticHndgrd_Green",
@@ -18322,7 +18338,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/M4_PlasticHndgrd_Green.png"
   },
   {
     "itemName": "M4_RISHndgrd",
@@ -18699,7 +18716,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Mag_AK101_30Rnd_Black.png"
   },
   {
     "itemName": "Mag_AK101_30Rnd_Green",
@@ -18708,7 +18726,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Mag_AK101_30Rnd_Green.png"
   },
   {
     "itemName": "Mag_AK74_30Rnd",
@@ -18733,7 +18752,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Mag_AK74_30Rnd_Black.png"
   },
   {
     "itemName": "Mag_AK74_30Rnd_Green",
@@ -18742,7 +18762,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Mag_AK74_30Rnd_Green.png"
   },
   {
     "itemName": "Mag_AK74_45Rnd",
@@ -18799,7 +18820,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Mag_AKM_Drum75Rnd_Black.png"
   },
   {
     "itemName": "Mag_AKM_Drum75Rnd_Green",
@@ -18808,7 +18830,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Mag_AKM_Drum75Rnd_Green.png"
   },
   {
     "itemName": "Mag_AKM_Drum_TEST",
@@ -18849,7 +18872,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Mag_AKM_Palm30Rnd_Black.png"
   },
   {
     "itemName": "Mag_AKM_Palm30Rnd_Green",
@@ -18858,7 +18882,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Mag_AKM_Palm30Rnd_Green.png"
   },
   {
     "itemName": "Mag_Aug_30Rnd",
@@ -18899,7 +18924,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Mag_CMAG_10Rnd_Black.png"
   },
   {
     "itemName": "Mag_CMAG_10Rnd_Green",
@@ -18908,7 +18934,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Mag_CMAG_10Rnd_Green.png"
   },
   {
     "itemName": "Mag_CMAG_20Rnd",
@@ -18933,7 +18960,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Mag_CMAG_20Rnd_Black.png"
   },
   {
     "itemName": "Mag_CMAG_20Rnd_Green",
@@ -18942,7 +18970,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Mag_CMAG_20Rnd_Green.png"
   },
   {
     "itemName": "Mag_CMAG_30Rnd",
@@ -22039,7 +22068,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 0.0 0.0",
-    "rotation_preset2": "180.0 0.0 0.0"
+    "rotation_preset2": "180.0 0.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/OvenIndoor.png"
   },
   {
     "itemName": "P1",
@@ -23056,7 +23086,8 @@
     "attachmentsslots": 1,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/PlateCarrierHolster_Desert.png"
   },
   {
     "itemName": "PlateCarrierHolster_Green",
@@ -23145,7 +23176,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 15,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/PlateCarrierPouches_Desert.png"
   },
   {
     "itemName": "PlateCarrierPouches_Green",
@@ -23234,7 +23266,8 @@
     "attachmentsslots": 6,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/PlateCarrierVest_Desert.png"
   },
   {
     "itemName": "PlateCarrierVest_Green",
@@ -24283,7 +24316,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Raycaster.png"
   },
   {
     "itemName": "RDG2SmokeGrenade_Black",
@@ -26708,7 +26742,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/SKS_Black.png"
   },
   {
     "itemName": "SKS_Green",
@@ -26717,7 +26752,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/SKS_Green.png"
   },
   {
     "itemName": "SlacksPants_Beige",
@@ -28966,7 +29002,8 @@
     "attachmentsslots": 3,
     "cargo_capacity": 56,
     "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0"
+    "rotation_preset2": "0.0 -90.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/TortillaBag_Desert.png"
   },
   {
     "itemName": "TortillaBag_Winter",
@@ -35990,20 +36027,6 @@
     "rotation_preset2": "180.0 0.0 0.0"
   },
   {
-    "itemName": "Land_House_1M3_Dam3",
-    "sub_category": "StaticObject",
-    "slotSize": 1000,
-    "attachmentsslots": 0,
-    "cargo_capacity": 0,
-    "rotation_preset": "0.0 0.0 0.0",
-    "rotation_preset2": "180.0 0.0 0.0",
-    "dimensionsVisual": [
-      3.5210657119750977,
-      7.466572284698486,
-      3.3142813444137573
-    ]
-  },
-  {
     "itemName": "Land_House_1M4",
     "sub_category": "StaticObject",
     "imageUrl": "https://samsobjectfinder.com/images/structures_takistan/residential/houses/land_house_1m4/land_house_1m4.jpg",
@@ -36100,34 +36123,6 @@
     "rotation_preset2": "180.0 0.0 0.0"
   },
   {
-    "itemName": "Land_House_1S1_Dam1",
-    "sub_category": "StaticObject",
-    "slotSize": 1000,
-    "attachmentsslots": 0,
-    "cargo_capacity": 0,
-    "rotation_preset": "0.0 0.0 0.0",
-    "rotation_preset2": "180.0 0.0 0.0",
-    "dimensionsVisual": [
-      3.5210657119750977,
-      7.466572284698486,
-      3.3142813444137573
-    ]
-  },
-  {
-    "itemName": "Land_House_1S1_Dam2",
-    "sub_category": "StaticObject",
-    "slotSize": 1000,
-    "attachmentsslots": 0,
-    "cargo_capacity": 0,
-    "rotation_preset": "0.0 0.0 0.0",
-    "rotation_preset2": "180.0 0.0 0.0",
-    "dimensionsVisual": [
-      3.5210657119750977,
-      7.466572284698486,
-      3.3142813444137573
-    ]
-  },
-  {
     "itemName": "Land_House_1S2",
     "sub_category": "StaticObject",
     "imageUrl": "https://samsobjectfinder.com/images/structures_takistan/residential/houses/land_house_1s2/land_house_1s2.jpg",
@@ -36206,20 +36201,6 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 0.0 0.0",
     "rotation_preset2": "180.0 0.0 0.0"
-  },
-  {
-    "itemName": "Land_House_2M1_Dam3",
-    "sub_category": "StaticObject",
-    "slotSize": 1000,
-    "attachmentsslots": 0,
-    "cargo_capacity": 0,
-    "rotation_preset": "0.0 0.0 0.0",
-    "rotation_preset2": "180.0 0.0 0.0",
-    "dimensionsVisual": [
-      3.5210657119750977,
-      7.466572284698486,
-      3.3142813444137573
-    ]
   },
   {
     "itemName": "Land_House_2M2",
@@ -38699,7 +38680,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 0.0 0.0",
-    "rotation_preset2": "180.0 0.0 0.0"
+    "rotation_preset2": "180.0 0.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/StaticObj_Decal_dirt_damage_long1_TK_DE.png"
   },
   {
     "itemName": "StaticObj_Decal_dirt_damage_long3_TK_DE",
@@ -38713,7 +38695,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 0.0 0.0",
-    "rotation_preset2": "180.0 0.0 0.0"
+    "rotation_preset2": "180.0 0.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/StaticObj_Decal_dirt_damage_long3_TK_DE.png"
   },
   {
     "itemName": "StaticObj_Furniture_PlasticBucket_DE",
@@ -39015,7 +38998,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 0.0 0.0",
-    "rotation_preset2": "180.0 0.0 0.0"
+    "rotation_preset2": "180.0 0.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/StaticObj_ShellCrater1_Desert_Decal_DE.png"
   },
   {
     "itemName": "StaticObj_ShellCrater2_Desert_Debris_lc_DE",
@@ -39397,7 +39381,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 0.0 0.0",
-    "rotation_preset2": "180.0 0.0 0.0"
+    "rotation_preset2": "180.0 0.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/StaticObj_decal_bulletholes_big_01_DE.png"
   },
   {
     "itemName": "StaticObj_decal_bulletholes_big_01_nolc_DE",
@@ -39427,7 +39412,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 0.0 0.0",
-    "rotation_preset2": "180.0 0.0 0.0"
+    "rotation_preset2": "180.0 0.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/StaticObj_decal_bulletholes_big_02_DE.png"
   },
   {
     "itemName": "StaticObj_decal_bulletholes_small_01_DE",
@@ -39441,7 +39427,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 0.0 0.0",
-    "rotation_preset2": "180.0 0.0 0.0"
+    "rotation_preset2": "180.0 0.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/StaticObj_decal_bulletholes_small_01_DE.png"
   },
   {
     "itemName": "StaticObj_decal_bulletholes_small_01_nolc_DE",
@@ -39471,7 +39458,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 0.0 0.0",
-    "rotation_preset2": "180.0 0.0 0.0"
+    "rotation_preset2": "180.0 0.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/StaticObj_decal_bulletholes_small_02_DE.png"
   },
   {
     "itemName": "StaticObj_decal_scorchmark_01_large_f_DE",
@@ -39485,7 +39473,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 0.0 0.0",
-    "rotation_preset2": "180.0 0.0 0.0"
+    "rotation_preset2": "180.0 0.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/StaticObj_decal_scorchmark_01_large_f_DE.png"
   },
   {
     "itemName": "StaticObj_decal_scorchmark_01_large_f_nolc_DE",
@@ -39515,7 +39504,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 0.0 0.0",
-    "rotation_preset2": "180.0 0.0 0.0"
+    "rotation_preset2": "180.0 0.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/StaticObj_decal_scorchmark_01_small_f_DE.png"
   },
   {
     "itemName": "StaticObj_decal_scorchmark_01_small_f_nolc_DE",
@@ -39916,20 +39906,6 @@
     "cargo_capacity": 20,
     "rotation_preset": "0.0 0.0 0.0",
     "rotation_preset2": "0.0 180.0 0.0"
-  },
-  {
-    "itemName": "Water_Well_N1",
-    "sub_category": "StaticObject",
-    "slotSize": 1000,
-    "attachmentsslots": 0,
-    "cargo_capacity": 0,
-    "rotation_preset": "0.0 0.0 0.0",
-    "rotation_preset2": "180.0 0.0 0.0",
-    "dimensionsVisual": [
-      3.5210657119750977,
-      7.466572284698486,
-      3.3142813444137573
-    ]
   },
   {
     "itemName": "Waterskin_Natural",
@@ -40954,20 +40930,6 @@
     "cargo_capacity": 12,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0"
-  },
-  {
-    "itemName": "ZmbM_takiCitizenUrbanB_BlueBright",
-    "sub_category": "infected",
-    "slotSize": 1000,
-    "attachmentsslots": 0,
-    "cargo_capacity": 12,
-    "rotation_preset": "0.0 90.0 0.0",
-    "rotation_preset2": "0.0 -90.0 0.0",
-    "dimensionsVisual": [
-      4.614973068237305,
-      3.022910475730896,
-      3.0850727558135986
-    ]
   },
   {
     "itemName": "ZmbM_takiCitizenUrbanB_Brown",
